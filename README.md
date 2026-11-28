@@ -1,3 +1,4 @@
+https://cz23255.github.io/note/
 # CCST4115 — Interactive Notes
 
 Single-file interactive study page for CCST4115 *Chemistry for Biomedical Science*.
